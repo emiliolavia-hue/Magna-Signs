@@ -1,0 +1,1246 @@
+
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magna Signs: Stop Feeding the System. Let the System Work for You.</title>
+    <meta name="description" content="A tailored proposal for Magna Signs — replace manual spreadsheets, paper job packs, and disconnected systems with one automated platform.">
+    <meta name="author" content="BigChange">
+    <meta property="og:title" content="Magna Signs & BigChange: The Enterprise Solution">
+    <meta property="og:description" content="An interactive proposal showing how BigChange solves manual reporting, paper job packs, and the multi-system bottleneck at Magna Signs.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bc-blue: #0072CE;
+            --bc-navy: #0A2240;
+            --bc-green: #28E289;
+            --bc-green-dark: #1fba6f;
+            --bc-orange: #FF6B00;
+            --bc-grey: #F5F6F8;
+            --bc-charcoal: #1a1a1a;
+            --bc-mid: #555;
+            --bc-border: #e2e5ea;
+            --bc-white: #FFFFFF;
+            --font-display: 'Fraunces', Georgia, serif;
+            --font-body: 'DM Sans', system-ui, sans-serif;
+            --radius: 12px;
+            --radius-sm: 8px;
+            --shadow: 0 1px 3px rgba(10,34,64,0.06), 0 6px 16px rgba(10,34,64,0.06);
+            --shadow-lg: 0 4px 12px rgba(10,34,64,0.08), 0 16px 40px rgba(10,34,64,0.10);
+            --transition: 0.25s ease;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body);
+            background: var(--bc-white);
+            color: var(--bc-charcoal);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+        section { padding: 5rem 0; }
+        h1, h2, h3 { font-family: var(--font-display); color: var(--bc-navy); line-height: 1.2; }
+        h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; }
+        h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; margin-bottom: 1rem; }
+        h3 { font-size: 1.25rem; font-weight: 700; }
+        p { max-width: 680px; }
+        a { color: var(--bc-blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .section-label {
+            display: inline-block;
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--bc-blue);
+            margin-bottom: 0.75rem;
+        }
+        .section-head { text-align: center; max-width: 700px; margin: 0 auto 3.5rem; }
+        .section-head p { margin: 0.5rem auto 0; color: var(--bc-mid); font-size: 1.05rem; }
+
+        /* ─── Buttons ─── */
+        .btn {
+            display: inline-block;
+            padding: 0.85rem 2rem;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all var(--transition);
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background: var(--bc-green);
+            color: var(--bc-navy);
+            border-color: var(--bc-green);
+        }
+        .btn-primary:hover { background: var(--bc-green-dark); border-color: var(--bc-green-dark); text-decoration: none; transform: translateY(-1px); box-shadow: 0 4px 14px rgba(40,226,137,0.35); }
+        .btn-outline {
+            background: transparent;
+            color: var(--bc-white);
+            border-color: rgba(255,255,255,0.4);
+        }
+        .btn-outline:hover { background: var(--bc-white); color: var(--bc-navy); text-decoration: none; }
+
+        /* ═══════════════════════════════════════════
+           HERO
+        ═══════════════════════════════════════════ */
+        #hero {
+            background: var(--bc-navy);
+            color: var(--bc-white);
+            padding: 4.5rem 0 5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -15%;
+            width: 55%;
+            height: 180%;
+            background: radial-gradient(ellipse, rgba(0,114,206,0.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .hero-logos {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+        .hero-logos img { height: 48px; }
+        .hero-logos .plus { color: rgba(255,255,255,0.35); font-size: 1.4rem; font-weight: 700; }
+        #hero h1 { color: var(--bc-white); text-align: center; max-width: 860px; margin: 0 auto 1.25rem; }
+        #hero .subhead {
+            text-align: center;
+            font-size: 1.1rem;
+            max-width: 720px;
+            margin: 0 auto 2.5rem;
+            opacity: 0.85;
+            line-height: 1.7;
+        }
+        .video-wrap {
+            position: relative;
+            padding-bottom: 56.25%;
+            max-width: 780px;
+            margin: 0 auto 2.5rem;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.45);
+            background: #000;
+        }
+        .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .hero-cta { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+
+        /* ═══════════════════════════════════════════
+           PAIN SECTION
+        ═══════════════════════════════════════════ */
+        #pain { background: var(--bc-grey); }
+        .pain-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .pain-card {
+            background: var(--bc-white);
+            border: 1px solid var(--bc-border);
+            border-radius: var(--radius);
+            padding: 1.75rem;
+        }
+        .pain-card .icon-circle {
+            width: 44px; height: 44px;
+            border-radius: 50%;
+            background: rgba(255,107,0,0.1);
+            display: flex; align-items: center; justify-content: center;
+            margin-bottom: 1rem;
+        }
+        .pain-card .icon-circle svg { width: 22px; height: 22px; color: var(--bc-orange); }
+        .pain-card h3 { margin-bottom: 0.5rem; font-family: var(--font-body); font-size: 1.05rem; }
+        .pain-card p { font-size: 0.93rem; color: var(--bc-mid); max-width: none; }
+        .pain-card .quote-inline {
+            display: block;
+            margin-top: 0.6rem;
+            font-style: italic;
+            color: var(--bc-navy);
+            font-size: 0.9rem;
+            border-left: 3px solid var(--bc-orange);
+            padding-left: 0.75rem;
+        }
+
+        /* ═══════════════════════════════════════════
+           SOLUTION SECTION
+        ═══════════════════════════════════════════ */
+        #solution { background: var(--bc-white); }
+        .solution-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+            margin-bottom: 3.5rem;
+            padding-bottom: 3.5rem;
+            border-bottom: 1px solid var(--bc-border);
+        }
+        .solution-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .solution-block.reversed { direction: rtl; }
+        .solution-block.reversed > * { direction: ltr; }
+        .sol-content .sol-number {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 32px; height: 32px;
+            border-radius: 50%;
+            background: var(--bc-blue);
+            color: var(--bc-white);
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        .sol-content h3 { font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 0.75rem; }
+        .sol-content p { font-size: 0.95rem; color: var(--bc-mid); margin-bottom: 0.75rem; }
+        .sol-content .outcome {
+            font-weight: 600;
+            color: var(--bc-navy);
+            font-size: 0.95rem;
+        }
+        .sol-proof {
+            background: var(--bc-grey);
+            border-radius: var(--radius);
+            padding: 1.75rem;
+            position: relative;
+        }
+        .sol-proof::before {
+            content: '\201C';
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            color: var(--bc-blue);
+            opacity: 0.2;
+            position: absolute;
+            top: 0.5rem;
+            left: 1rem;
+            line-height: 1;
+        }
+        .sol-proof blockquote {
+            font-style: italic;
+            font-size: 0.95rem;
+            color: var(--bc-charcoal);
+            line-height: 1.6;
+            margin-bottom: 0.75rem;
+            padding-left: 0.25rem;
+        }
+        .sol-proof .proof-source {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--bc-blue);
+        }
+        .sol-proof .proof-stat {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--bc-green-dark);
+            margin-bottom: 0.25rem;
+        }
+
+        /* ═══════════════════════════════════════════
+           TWO SCENARIOS
+        ═══════════════════════════════════════════ */
+        #scenarios { background: var(--bc-grey); }
+        .scenario-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .scenario-card {
+            background: var(--bc-white);
+            border: 2px solid var(--bc-border);
+            border-radius: var(--radius);
+            padding: 2.25rem;
+            position: relative;
+            transition: border-color var(--transition), box-shadow var(--transition);
+        }
+        .scenario-card:hover { border-color: var(--bc-blue); box-shadow: var(--shadow); }
+        .scenario-card .sc-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            margin-bottom: 1.25rem;
+        }
+        .scenario-card .sc-badge.blue { background: rgba(0,114,206,0.1); color: var(--bc-blue); }
+        .scenario-card .sc-badge.green { background: rgba(40,226,137,0.15); color: var(--bc-green-dark); }
+        .scenario-card h3 { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 0.75rem; }
+        .scenario-card .sc-desc { font-size: 0.95rem; color: var(--bc-mid); margin-bottom: 1.25rem; max-width: none; }
+        .sc-detail-list { list-style: none; margin-bottom: 1.25rem; }
+        .sc-detail-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .sc-detail-list li svg { flex-shrink: 0; width: 18px; height: 18px; color: var(--bc-blue); margin-top: 2px; }
+        .sc-replaces { font-size: 0.85rem; color: var(--bc-mid); padding-top: 1rem; border-top: 1px solid var(--bc-border); }
+        .sc-replaces strong { color: var(--bc-navy); }
+        .scenario-note {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1.25rem;
+            background: var(--bc-white);
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--bc-border);
+            font-size: 0.93rem;
+            color: var(--bc-mid);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .scenario-note strong { color: var(--bc-navy); }
+
+        /* ═══════════════════════════════════════════
+           CASE STUDIES
+        ═══════════════════════════════════════════ */
+        #proof { background: var(--bc-grey); }
+        .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .proof-card {
+            background: var(--bc-white);
+            border: 1px solid var(--bc-border);
+            border-radius: var(--radius);
+            padding: 2rem 1.75rem;
+            display: flex;
+            flex-direction: column;
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
+        .proof-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .proof-card .card-logo {
+            height: 36px;
+            max-width: 160px;
+            object-fit: contain;
+            margin-bottom: 1.25rem;
+            display: block;
+        }
+        .proof-card .card-logo-text {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--bc-navy);
+            margin-bottom: 1.25rem;
+        }
+        .proof-card .card-industry {
+            font-size: 0.78rem;
+            color: var(--bc-mid);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .proof-card .card-stat {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--bc-blue);
+            margin-bottom: 0.75rem;
+            line-height: 1.2;
+        }
+        .proof-card .card-body {
+            font-size: 0.9rem;
+            color: var(--bc-mid);
+            flex-grow: 1;
+            margin-bottom: 1.25rem;
+        }
+        .proof-card .card-link {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--bc-orange);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .proof-card .card-link svg { width: 14px; height: 14px; }
+
+        /* ═══════════════════════════════════════════
+           ROI CALCULATOR
+        ═══════════════════════════════════════════ */
+        #roi { background: var(--bc-white); }
+        .calc-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 2.5rem;
+            background: var(--bc-grey);
+            border-radius: var(--radius);
+            padding: 2.5rem;
+        }
+        .calc-input { margin-bottom: 1.5rem; }
+        .calc-input label {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .calc-input label .val { color: var(--bc-blue); }
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 6px;
+            background: var(--bc-border);
+            border-radius: 3px;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px; height: 18px;
+            background: var(--bc-blue);
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+        }
+        .roi-results { text-align: center; display: flex; flex-direction: column; justify-content: center; }
+        .roi-results h3 { margin-bottom: 0.5rem; }
+        .total-num {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            color: var(--bc-green-dark);
+            line-height: 1;
+            margin-bottom: 0.25rem;
+        }
+        .total-caption { font-size: 0.9rem; color: var(--bc-mid); margin: 0 auto 1.5rem; }
+        .donut-wrap { width: 200px; height: 200px; margin: 0 auto 1rem; }
+        .donut-chart { transform: rotate(-90deg); }
+        .donut-segment { fill: none; stroke-width: 18; transition: stroke-dashoffset 0.4s ease, stroke-dasharray 0.4s ease; }
+        .legend { list-style: none; display: flex; justify-content: center; gap: 1.25rem; flex-wrap: wrap; }
+        .legend li { display: flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; font-weight: 500; }
+        .legend .dot { width: 10px; height: 10px; border-radius: 50%; }
+        .breakdown { margin-top: 2rem; }
+        .breakdown details {
+            background: var(--bc-white);
+            border: 1px solid var(--bc-border);
+            border-radius: var(--radius-sm);
+            margin-bottom: 0.5rem;
+        }
+        .breakdown summary {
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .breakdown summary .saving { color: var(--bc-green-dark); }
+        .breakdown .detail-text { padding: 0 1rem 0.75rem; font-size: 0.85rem; color: var(--bc-mid); border-top: 1px solid var(--bc-border); padding-top: 0.75rem; margin-top: 0; }
+
+        /* ═══════════════════════════════════════════
+           IMPLEMENTATION
+        ═══════════════════════════════════════════ */
+        #implementation { background: var(--bc-grey); }
+        .timeline-row {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+        .timeline-step {
+            background: var(--bc-white);
+            border: 1px solid var(--bc-border);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            position: relative;
+            cursor: pointer;
+            transition: all var(--transition);
+        }
+        .timeline-step:hover, .timeline-step.active { border-color: var(--bc-blue); box-shadow: var(--shadow); }
+        .timeline-step .step-num {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--bc-blue);
+            margin-bottom: 0.5rem;
+        }
+        .timeline-step .step-bar {
+            height: 4px;
+            border-radius: 2px;
+            margin-bottom: 0.75rem;
+        }
+        .timeline-step h4 { font-family: var(--font-body); font-size: 0.95rem; font-weight: 700; color: var(--bc-navy); }
+        .timeline-detail {
+            background: var(--bc-white);
+            border: 1px solid var(--bc-border);
+            border-radius: var(--radius);
+            padding: 1.75rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow);
+        }
+        .timeline-detail h4 { font-size: 1.15rem; margin-bottom: 0.35rem; color: var(--bc-navy); }
+        .timeline-detail .tl-period { font-weight: 600; color: var(--bc-blue); font-size: 0.9rem; margin-bottom: 0.5rem; }
+        .timeline-detail p { font-size: 0.93rem; color: var(--bc-mid); }
+
+        .support-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .support-card {
+            background: var(--bc-white);
+            border: 1px solid var(--bc-border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            text-align: center;
+        }
+        .support-card img { width: 100%; height: 150px; object-fit: cover; }
+        .support-card .sc-body { padding: 1.25rem; }
+        .support-card h4 { font-family: var(--font-body); font-size: 1rem; font-weight: 700; color: var(--bc-navy); margin-bottom: 0.35rem; }
+        .support-card p { font-size: 0.85rem; color: var(--bc-mid); margin: 0 auto; }
+
+        /* ═══════════════════════════════════════════
+           PRICING / NEXT STEPS
+        ═══════════════════════════════════════════ */
+        #pricing {
+            background: var(--bc-navy);
+            color: var(--bc-white);
+            padding: 4.5rem 0 5rem;
+        }
+        .pricing-card {
+            background: var(--bc-white);
+            color: var(--bc-charcoal);
+            border-radius: var(--radius);
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 3rem;
+            box-shadow: var(--shadow-lg);
+            border-top: 5px solid var(--bc-blue);
+        }
+        .pricing-card h2 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+        .pricing-card > p { margin-bottom: 1.5rem; font-size: 1rem; color: var(--bc-mid); }
+        .pkg-list {
+            list-style: none;
+            margin-bottom: 2rem;
+            display: grid;
+            gap: 0.5rem;
+        }
+        .pkg-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            font-size: 0.95rem;
+        }
+        .pkg-list li svg { flex-shrink: 0; width: 20px; height: 20px; color: var(--bc-green-dark); margin-top: 2px; }
+
+        .quote-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+        .quote-table th {
+            background: var(--bc-navy);
+            color: var(--bc-white);
+            padding: 0.65rem 0.75rem;
+            text-align: left;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .quote-table td {
+            padding: 0.75rem;
+            border-bottom: 1px solid var(--bc-border);
+            vertical-align: top;
+        }
+        .quote-table .item-name { font-weight: 700; color: var(--bc-navy); display: block; margin-bottom: 2px; }
+        .quote-table .item-desc { font-size: 0.82rem; color: var(--bc-mid); }
+        .quote-table .totals-row { background: var(--bc-grey); font-weight: 700; font-size: 1.05rem; }
+        .quote-table .totals-row td { border-top: 2px solid var(--bc-navy); }
+        .pricing-cta { text-align: center; margin: 2rem 0 2.5rem; }
+
+        .next-steps-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.25rem;
+            margin-top: 2rem;
+        }
+        .ns-item {
+            background: var(--bc-grey);
+            border-radius: var(--radius-sm);
+            padding: 1.25rem;
+        }
+        .ns-item .ns-num {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 28px; height: 28px;
+            border-radius: 50%;
+            background: var(--bc-blue);
+            color: var(--bc-white);
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+        }
+        .ns-item h4 { font-family: var(--font-body); font-size: 0.95rem; font-weight: 700; color: var(--bc-navy); margin-bottom: 0.35rem; }
+        .ns-item p { font-size: 0.85rem; color: var(--bc-mid); max-width: none; }
+
+        /* ─── Footer ─── */
+        footer {
+            background: var(--bc-navy);
+            color: rgba(255,255,255,0.5);
+            padding: 2.5rem 0;
+            text-align: center;
+            font-size: 0.82rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        /* ─── Responsive ─── */
+        @media (max-width: 900px) {
+            .pain-grid, .proof-grid, .solution-block, .solution-block.reversed,
+            .calc-wrap, .support-row, .next-steps-list, .timeline-row, .scenario-grid {
+                grid-template-columns: 1fr;
+            }
+            .solution-block.reversed { direction: ltr; }
+            .timeline-row { grid-template-columns: repeat(3, 1fr); }
+            section { padding: 3.5rem 0; }
+            .pricing-card { padding: 2rem 1.5rem; }
+        }
+        @media (max-width: 600px) {
+            .timeline-row { grid-template-columns: 1fr 1fr; }
+            .quote-table thead { display: none; }
+            .quote-table, .quote-table tbody, .quote-table tr, .quote-table td { display: block; width: 100%; }
+            .quote-table tr { margin-bottom: 1rem; border: 1px solid var(--bc-border); border-radius: var(--radius-sm); padding: 0.75rem; }
+            .quote-table td { border-bottom: none; padding: 0.25rem 0; }
+            .quote-table td::before { content: attr(data-label); display: block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: var(--bc-mid); margin-bottom: 2px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════ -->
+<section id="hero">
+    <div class="container">
+        <div class="hero-logos">
+            <img src="https://uksigns.org/wp-content/uploads/2016/10/Magna-logo-300x107.jpg" alt="Magna Signs" style="filter: brightness(0) invert(1);">
+            <span class="plus">+</span>
+            <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange">
+        </div>
+
+        <h1>120 jobs a week, five disconnected systems, and everything held together by people. BigChange can change that all.</h1>
+
+        <p class="subhead">A tailored proposal is built for Chloe and Mike. It covers exactly how BigChange replaces the manual planning, paper job packs, and multi-system juggling at Magna Signs — and what the numbers look like.</p>
+
+        <div class="video-wrap">
+            <iframe src="https://copilot.clari.com/guest/sharedCall/69e93529b8334c5bf4c1c9c3?callId=0c37debc-1eb2-4cb7-91dd-61983b875474&callTitle=BigChange%20Demonstration%20for%20Magna%20Signs" allowfullscreen></iframe>
+        </div>
+
+        <div class="hero-cta">
+            <a href="#pricing" class="btn btn-primary">View Pricing &amp; Next Steps</a>
+            <a href="#pain" class="btn btn-outline">See The Business Case</a>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     PAIN — What we heard
+════════════════════════════════════════════════ -->
+<section id="pain">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-label">What We Heard</span>
+            <h2>Six problems costing Magna Signs time, money, and clarity every single day</h2>
+            <p>These came directly from our conversations with Chloe and Mike.</p>
+        </div>
+
+        <div class="pain-grid">
+            <div class="pain-card">
+                <div class="icon-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182"/></svg>
+                </div>
+                <h3>The schedule changes multiple times a day — and every change is manual</h3>
+                <p>Planning lives in a spreadsheet. Every time a job moves, you're updating the sheet, then emailing, then telling people in person.</p>
+                <span class="quote-inline">"I update it, and then I've got to let this person know, this person know, this person know."</span>
+            </div>
+
+            <div class="pain-card">
+                <div class="icon-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>
+                </div>
+                <h3>Paper job packs get lost, damaged, and create double-entry</h3>
+                <p>Proofs, install sheets, risk assessments, and sign-off forms all go into a physical sleeve. When that sleeve disappears, so does the audit trail.</p>
+                <span class="quote-inline">"Things like that get lost, they get damaged. So that's not really ideal."</span>
+            </div>
+
+            <div class="pain-card">
+                <div class="icon-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <h3>Fitters can't see their own schedule</h3>
+                <p>Your install team has no self-serve access to what's next. They walk up and ask. Every morning, the same bottleneck.</p>
+                <span class="quote-inline">"They'll come up and they'll ask me, what have I got for tomorrow?"</span>
+            </div>
+
+            <div class="pain-card">
+                <div class="icon-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/></svg>
+                </div>
+                <h3>Photos and updates live in WhatsApp and email chains</h3>
+                <p>Site photos arrive via WhatsApp. You download them, upload them to the server, then email project managers. Every single day.</p>
+                <span class="quote-inline">"It's all over the place. I'd like a central location."</span>
+            </div>
+
+            <div class="pain-card">
+                <div class="icon-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+                </div>
+                <h3>If a key person is off, work stops</h3>
+                <p>Job knowledge lives in people's heads, not in a system. One sick day and the team is guessing what's outstanding.</p>
+                <span class="quote-inline">"It shouldn't be all in my brain."</span>
+            </div>
+
+            <div class="pain-card">
+                <div class="icon-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 15L3 9m0 0l6-6M3 9h12a6 6 0 010 12h-3"/></svg>
+                </div>
+                <h3>Partial completions vanish between systems</h3>
+                <p>When 4 of 5 signs get installed and the fifth needs rework, tracking that outstanding item across Clarity, Smartsheets, and Excel is fragile.</p>
+                <span class="quote-inline">"It's quite easy to lose track of what item still needs to be installed."</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     SOLUTION — How BigChange Solves It
+════════════════════════════════════════════════ -->
+<section id="solution">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-label">How BigChange Solves It</span>
+            <h2>One platform. One source of truth. Zero chasing.</h2>
+            <p>Each pain point above has a direct answer in BigChange — backed by results from companies that looked like Magna Signs before they switched.</p>
+        </div>
+
+        <!-- Solution 1 -->
+        <div class="solution-block">
+            <div class="sol-content">
+                <div class="sol-number">1</div>
+                <h3>Drag-and-drop scheduling that updates everyone instantly</h3>
+                <p>Move a job on the BigChange schedule and every affected fitter sees the change on their phone within seconds. No emails, no phone calls, no walking over to someone's desk. The schedule changes multiple times a day? Fine. That's what the system is built for.</p>
+                <p class="outcome">Outcome: Schedule changes that used to take 20 minutes of phone calls and emails now take one drag.</p>
+            </div>
+            <div class="sol-proof">
+                <div class="proof-stat">2x engineers, 0 extra admin</div>
+                <blockquote>Hodge Clemco — a UK manufacturer and installer — doubled their field engineer team without hiring a single additional support person. Automated scheduling and real-time job dispatch meant the back office absorbed twice the workload with the same headcount.</blockquote>
+                <span class="proof-source">Hodge Clemco — Manufacturing, Installation &amp; Maintenance</span>
+            </div>
+        </div>
+
+        <!-- Solution 2 -->
+        <div class="solution-block reversed">
+            <div class="sol-content">
+                <div class="sol-number">2</div>
+                <h3>Digital job packs replace paper sleeves entirely</h3>
+                <p>Proofs, install sheets, site survey photos, fitting specifications — all attached to the job in BigChange. Fitters open the app and everything is there. On-site, they fill in the digital job card, capture photos, and get customer sign-off. The completed report is instantly available to anyone in the business.</p>
+                <p class="outcome">Outcome: No more lost paperwork. No more chasing WhatsApp. Project managers get results the moment the job closes.</p>
+            </div>
+            <div class="sol-proof">
+                <blockquote>"We were continually churning out paper that needed to be in the right place at the right time. We produced it, filled it in, copied it, filed it, scanned it and emailed it. Now everything is digital."</blockquote>
+                <span class="proof-source">Claire Smith, Service Coordinator — Angloco (UK Manufacturer)</span>
+            </div>
+        </div>
+
+        <!-- Solution 3 -->
+        <div class="solution-block">
+            <div class="sol-content">
+                <div class="sol-number">3</div>
+                <h3>Automated reports and status triggers do the chasing for you</h3>
+                <p>You described wanting a 6am email every morning with yesterday's completed job cards sent to every relevant project manager. BigChange automations can do that. When a job status changes to "completed," the system can notify the account manager, send the job card to the customer, and flag the job for invoicing — without anyone lifting a finger.</p>
+                <p class="outcome">Outcome: The system does the work. You said it yourself — that's what you want.</p>
+            </div>
+            <div class="sol-proof">
+                <div class="proof-stat">40% more efficient</div>
+                <blockquote>"Through automation, we have significantly reduced the customer calls we make. Saving all that wasted time — we are certainly 40% more efficient — it has freed up two members of staff to focus on customer service."</blockquote>
+                <span class="proof-source">Celsius Plumbing &amp; Heating — BigChange automation user</span>
+            </div>
+        </div>
+
+        <!-- Solution 4 -->
+        <div class="solution-block reversed">
+            <div class="sol-content">
+                <div class="sol-number">4</div>
+                <h3>Superimposed map planning cuts unnecessary mileage</h3>
+                <p>See all your unscheduled jobs plotted on a map alongside live vehicle positions. Group fitters by geography instead of guessing. BigChange's route optimisation suggests the most efficient sequence — and accounts for live traffic. Customers on BigChange report an average 10% reduction in fuel and 10 fewer travel hours per mobile worker per month.</p>
+                <p class="outcome">Outcome: Fewer miles, lower fuel costs, and fitters spending more time installing rather than driving.</p>
+            </div>
+            <div class="sol-proof">
+                <div class="proof-stat">10% less fuel. 10 hrs less travel.</div>
+                <blockquote>Across BigChange's customer base, businesses report an average 10% reduction in fuel use and 10 fewer travel hours per mobile worker per month — driven by intelligent route optimisation and live map-based planning.</blockquote>
+                <span class="proof-source">BigChange platform data (via Google Cloud case study)</span>
+            </div>
+        </div>
+
+        <!-- Solution 5 -->
+        <div class="solution-block">
+            <div class="sol-content">
+                <div class="sol-number">5</div>
+                <h3>One thread from quote to install to invoice — nothing lost in handover</h3>
+                <p>Every job carries its reference number, notes, attachments, and status flags through the entire lifecycle. When design flags something as "ready for install," an automation can notify you immediately. When a fitter marks 4 of 5 signs as completed, the remaining item stays flagged as outstanding — visible to everyone, not just the person who happened to be on-site.</p>
+                <p class="outcome">Outcome: No more "it's in someone's head." The system holds the knowledge, not the individual.</p>
+            </div>
+            <div class="sol-proof">
+                <div class="proof-stat">800% growth</div>
+                <blockquote>"BigChange has given us the working practices and management structure of a much bigger company from day one. Everything from initial enquiry through to job completion, invoicing and customer care follow-ups runs through one thread."</blockquote>
+                <span class="proof-source">Paul Van Heeswyk, MD — Crucial Engineering (Manufacturing &amp; Installation)</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     TWO SCENARIOS
+════════════════════════════════════════════════ -->
+<section id="scenarios">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-label">Two Paths Forward</span>
+            <h2>Bolt-on for fitting, or replace everything end-to-end</h2>
+            <p>We discussed both options on our call. Here's what each scenario looks like in practice — Emilio will build a proof of concept for both so you can compare side by side.</p>
+        </div>
+
+        <div class="scenario-grid">
+            <div class="scenario-card">
+                <span class="sc-badge blue">Scenario A</span>
+                <h3>BigChange for the Fitting Team</h3>
+                <p class="sc-desc">BigChange handles everything from the point a job is ready for install. Your fitters get the app, your vehicles get tracked, and your paper job packs disappear. Clarity and Smartsheets continue to run sales and production — with the option of an API handoff into BigChange when a job is flagged as "ready for fitting."</p>
+
+                <ul class="sc-detail-list">
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Drag-and-drop scheduling replaces the Excel weekly planner</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Digital job cards, photos, and customer sign-off via the mobile app</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Hard-wired vehicle tracking replaces Ram Tracker</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Automated reports to project managers and sales on job completion</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Sage 50 integration for invoicing alignment</span>
+                    </li>
+                </ul>
+
+                <p class="sc-replaces"><strong>Replaces:</strong> Excel planning schedule, paper job packs, Ram Tracker, WhatsApp photo workflow</p>
+            </div>
+
+            <div class="scenario-card">
+                <span class="sc-badge green">Scenario B</span>
+                <h3>BigChange Replaces Everything</h3>
+                <p class="sc-desc">BigChange becomes the single system for the entire project lifecycle — from sales quotation, through design and production tracking, to installation and invoicing. The CRM notes function acts as the thread that ties every department together. Status flags and automations replace the human links between Clarity, Smartsheets, and Excel.</p>
+
+                <ul class="sc-detail-list">
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Everything in Scenario A, plus full lifecycle management</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Sales quoting and job creation from the CRM</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Production tracking via custom flags — design, fabrication, print, QC, paint — with automations triggering the next stage</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>Notes trail replaces email chains — every department sees the same job history</span>
+                    </li>
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>One reference number, one thread, from first quote to final invoice</span>
+                    </li>
+                </ul>
+
+                <p class="sc-replaces"><strong>Replaces:</strong> Clarity, Smartsheets, Excel schedule, paper job packs, Ram Tracker, WhatsApp</p>
+            </div>
+        </div>
+
+        <div class="scenario-note">
+            <strong>You don't have to choose yet.</strong> You could start with Scenario A for the fitting team, then expand to Scenario B after 12 months once the team is comfortable. The business has to keep running during the transition — a phased approach keeps friction low.
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     SOCIAL PROOF — Case Studies
+════════════════════════════════════════════════ -->
+<section id="proof">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-label">Proof</span>
+            <h2>Companies that looked like Magna Signs — before BigChange</h2>
+            <p>These are UK manufacturers and installers who replaced paper, spreadsheets, and disconnected systems with one platform.</p>
+        </div>
+
+        <div class="proof-grid">
+            <div class="proof-card">
+                <span class="card-logo-text">Crucial Engineering</span>
+                <span class="card-industry">Aluminium Fabrication &amp; Installation</span>
+                <div class="card-stat">800% growth in 6 years</div>
+                <p class="card-body">Started using BigChange three months after founding. Manages the full lifecycle — manufacturing, automated access systems, industrial doors, aluminium fabrication — from enquiry through to job completion and invoicing. Paper-free for 6+ years.</p>
+                <a href="https://www.bigchange.com/success-stories/crucial-engineering" target="_blank" class="card-link">Read the full story <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+            </div>
+
+            <div class="proof-card">
+                <span class="card-logo-text">Angloco</span>
+                <span class="card-industry">Vehicle Manufacturing &amp; Servicing</span>
+                <div class="card-stat">2x production capacity</div>
+                <p class="card-body">UK manufacturer of fire fighting vehicles. Replaced paper worksheets and job cards with digital workflows. Doubled production capacity and grew turnover by nearly 100% — while eliminating the paper trail entirely.</p>
+                <a href="https://www.bigchange.com/us/success-stories/angloco-fights-job-management-fires-with-bigchange" target="_blank" class="card-link">Read the full story <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+            </div>
+
+            <div class="proof-card">
+                <span class="card-logo-text">Dock Solutions</span>
+                <span class="card-industry">Manufacturing &amp; Installation</span>
+                <div class="card-stat">85% turnover increase</div>
+                <p class="card-body">Manufactures, installs, and services dock levellers and loading bay equipment for clients including M&S, Halfords, and Bentley Motors. Moved from paper-based management to automated scheduling. Production rose nearly 300%.</p>
+                <a href="https://www.bigchange.com/case-study/bigchange-helps-boost-turnover-for-dock-solutions" target="_blank" class="card-link">Read the full story <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     ROI CALCULATOR
+════════════════════════════════════════════════ -->
+<section id="roi">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-label">Savings Estimate</span>
+            <h2>What this is worth to Magna Signs annually</h2>
+            <p>Defaults set to your team structure. Adjust the sliders to model different scenarios.</p>
+        </div>
+
+        <div class="calc-wrap">
+            <div>
+                <h3 style="margin-bottom:1.5rem;">Your Business</h3>
+                <div class="calc-input">
+                    <label><span>Fitters</span><span class="val" id="v-eng">8</span></label>
+                    <input type="range" id="r-eng" min="5" max="50" value="8">
+                </div>
+                <div class="calc-input">
+                    <label><span>Jobs per Day (total)</span><span class="val" id="v-jobs">5</span></label>
+                    <input type="range" id="r-jobs" min="1" max="20" value="5">
+                </div>
+                <div class="calc-input">
+                    <label><span>Office Staff on Planning / Admin</span><span class="val" id="v-off">3</span></label>
+                    <input type="range" id="r-off" min="1" max="20" value="3">
+                </div>
+                <div class="calc-input">
+                    <label><span>Avg. Office Salary (£)</span><span class="val" id="v-sal">£25,000</span></label>
+                    <input type="range" id="r-sal" min="20000" max="60000" value="25000" step="500">
+                </div>
+
+                <div style="margin-top:1.5rem; padding:1.25rem; background:var(--bc-white); border-radius:var(--radius-sm); border:1px solid var(--bc-border);">
+                    <h4 style="font-size:0.85rem; margin-bottom:0.5rem; color:var(--bc-navy);">Assumptions</h4>
+                    <p style="font-size:0.82rem; color:var(--bc-mid); margin-bottom:0;">Field productivity gain: 15% · Office admin reduction: 20% · Fuel savings: 12% (based on ~£4,000/van/year)</p>
+                </div>
+            </div>
+
+            <div class="roi-results">
+                <h3>Estimated Annual Savings</h3>
+                <div class="total-num" id="total-savings">£0</div>
+                <p class="total-caption">Total annual business benefit</p>
+
+                <div class="donut-wrap">
+                    <svg class="donut-chart" width="100%" height="100%" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="40" fill="transparent" stroke="#e8eaed" stroke-width="16"></circle>
+                        <circle id="d-eng" class="donut-segment" cx="50" cy="50" r="40" stroke="var(--bc-blue)" stroke-dasharray="0 251.2"></circle>
+                        <circle id="d-off" class="donut-segment" cx="50" cy="50" r="40" stroke="var(--bc-green-dark)" stroke-dasharray="0 251.2"></circle>
+                        <circle id="d-fuel" class="donut-segment" cx="50" cy="50" r="40" stroke="var(--bc-orange)" stroke-dasharray="0 251.2"></circle>
+                    </svg>
+                </div>
+                <ul class="legend">
+                    <li><span class="dot" style="background:var(--bc-blue);"></span>Field Productivity</li>
+                    <li><span class="dot" style="background:var(--bc-green-dark);"></span>Office Productivity</li>
+                    <li><span class="dot" style="background:var(--bc-orange);"></span>Fuel Savings</li>
+                </ul>
+
+                <div class="breakdown">
+                    <details open>
+                        <summary><span>Field Productivity</span><span class="saving" id="s-eng">£0</span></summary>
+                        <p class="detail-text" id="t-eng"></p>
+                    </details>
+                    <details open>
+                        <summary><span>Office Productivity</span><span class="saving" id="s-off">£0</span></summary>
+                        <p class="detail-text" id="t-off"></p>
+                    </details>
+                    <details open>
+                        <summary><span>Fuel Savings</span><span class="saving" id="s-fuel">£0</span></summary>
+                        <p class="detail-text" id="t-fuel"></p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     IMPLEMENTATION
+════════════════════════════════════════════════ -->
+<section id="implementation">
+    <div class="container">
+        <div class="section-head">
+            <span class="section-label">Implementation</span>
+            <h2>How we get you live — without disrupting the business</h2>
+            <p>BigChange spends upwards of 30 hours building the system bespoke to your workflows. Here's how the rollout works.</p>
+        </div>
+
+        <div class="timeline-row">
+            <div class="timeline-step active" data-title="Discovery &amp; Build" data-period="Month 1" data-desc="Your dedicated Onboarding Manager maps your workflows — from design handoff through production to install — and configures BigChange to match. Templates, flags, automations, and user permissions are set up before anyone touches the system.">
+                <span class="step-num">Month 1</span>
+                <div class="step-bar" style="background:var(--bc-blue);"></div>
+                <h4>Discovery &amp; Build</h4>
+            </div>
+            <div class="timeline-step" data-title="Pilot &amp; Training" data-period="Month 2" data-desc="A small group of super-users (likely Chloe + 2–3 fitters) start using the system on live jobs. This is where we stress-test the setup against real Magna Signs workflows and iron out any gaps before the full team gets on board.">
+                <span class="step-num">Month 2</span>
+                <div class="step-bar" style="background:var(--bc-orange);"></div>
+                <h4>Pilot &amp; Training</h4>
+            </div>
+            <div class="timeline-step" data-title="Full Rollout" data-period="Month 3" data-desc="Feedback from the pilot is applied, then the full fitter team and remaining office users are trained and onboarded. BigChange becomes the primary system.">
+                <span class="step-num">Month 3</span>
+                <div class="step-bar" style="background:var(--bc-green-dark);"></div>
+                <h4>Full Rollout</h4>
+            </div>
+            <div class="timeline-step" data-title="Go-Live" data-period="Month 3–4" data-desc="BigChange is the system of record. Ram Tracker is decommissioned. Paper job packs stop. Fitters are self-serving their schedules from the app.">
+                <span class="step-num">Month 3–4</span>
+                <div class="step-bar" style="background:var(--bc-navy);"></div>
+                <h4>Go-Live</h4>
+            </div>
+            <div class="timeline-step" data-title="Ongoing Support" data-period="Month 4+" data-desc="You move to BigChange's UK-based RoadCrew support team — available 24/7. Your Customer Success Manager helps you optimise the system as the business grows.">
+                <span class="step-num">Ongoing</span>
+                <div class="step-bar" style="background:var(--bc-mid);"></div>
+                <h4>Support</h4>
+            </div>
+        </div>
+
+        <div class="timeline-detail" id="tl-detail">
+            <h4 id="tl-title">Discovery &amp; Build</h4>
+            <p class="tl-period" id="tl-period">Month 1</p>
+            <p id="tl-desc">Your dedicated Onboarding Manager maps your workflows — from design handoff through production to install — and configures BigChange to match. Templates, flags, automations, and user permissions are set up before anyone touches the system.</p>
+        </div>
+
+        <div class="support-row">
+            <div class="support-card">
+                <img src="https://i.postimg.cc/C5Tx2xqF/Implementation.png" alt="Onboarding">
+                <div class="sc-body">
+                    <h4>Dedicated Onboarding Manager</h4>
+                    <p>One person owns your implementation from start to finish. They learn Magna Signs, not the other way around.</p>
+                </div>
+            </div>
+            <div class="support-card">
+                <img src="https://iili.io/KGKGBLX.md.jpg" alt="Project Portal">
+                <div class="sc-body">
+                    <h4>BigChange Project Portal</h4>
+                    <p>Real-time visibility of your onboarding progress — so the MD always knows exactly where things stand.</p>
+                </div>
+            </div>
+            <div class="support-card">
+                <img src="https://iili.io/KErc8eR.md.png" alt="UK Support">
+                <div class="sc-body">
+                    <h4>24/7 UK-Based Support</h4>
+                    <p>When you need help, you speak to an expert at BigChange's Leeds HQ. Not a chatbot. Not a queue.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     PRICING & NEXT STEPS
+════════════════════════════════════════════════ -->
+<section id="pricing">
+    <div class="container">
+        <div class="pricing-card">
+            <span class="section-label" style="color:var(--bc-blue);">Commercial Package</span>
+            <h2>Pricing for Magna Signs</h2>
+            <p>Everything below is included. No hidden costs, no surprise add-ons.</p>
+
+            <ul class="pkg-list">
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span><strong>3 Back Office Web Users</strong> — full scheduling, CRM, and reporting access</span>
+                </li>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span><strong>9 Field User Licences</strong> — mobile app + hard-wired vehicle tracking included</span>
+                </li>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span><strong>3 Subcontractor Licences</strong> — £1 per completed job, invoiced monthly in arrears</span>
+                </li>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span><strong>Sage 50 Integration</strong> — setup and ongoing support included</span>
+                </li>
+            </ul>
+
+            <table class="quote-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Qty</th>
+                        <th scope="col">Product</th>
+                        <th scope="col">Unit Price</th>
+                        <th scope="col">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Qty">3</td>
+                        <td data-label="Product">
+                            <span class="item-name">BCA/JobWatchBU</span>
+                            <span class="item-desc">JobWatch Software — Back Office Web User</span>
+                        </td>
+                        <td data-label="Unit Price">£79.95 / month</td>
+                        <td data-label="Total">£239.85 / month</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">9</td>
+                        <td data-label="Product">
+                            <span class="item-name">BCA/JobWatchHT/CSS</span>
+                            <span class="item-desc">JobWatch Software &amp; Mobile App with Hard-Wired Vehicle Tracking</span>
+                        </td>
+                        <td data-label="Unit Price">£79.95 / month</td>
+                        <td data-label="Total">£719.55 / month</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">3</td>
+                        <td data-label="Product">
+                            <span class="item-name">BCA/SubContractor</span>
+                            <span class="item-desc">Subcontractor Licence — £1 per completed job, invoiced monthly in arrears</span>
+                        </td>
+                        <td data-label="Unit Price">£0.00 / month</td>
+                        <td data-label="Total">£0.00 / month</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">1</td>
+                        <td data-label="Product">
+                            <span class="item-name">BCA/SAGE50ADV</span>
+                            <span class="item-desc">Sage 50 Link — including setup and support</span>
+                        </td>
+                        <td data-label="Unit Price">£125.00 / month</td>
+                        <td data-label="Total">£125.00 / month</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Qty">1</td>
+                        <td data-label="Product">
+                            <span class="item-name">BCA/Onboarding-Premier</span>
+                            <span class="item-desc">Premier Implementation Package</span>
+                        </td>
+                        <td data-label="Unit Price">£133.00 / month</td>
+                        <td data-label="Total">£133.00 / month</td>
+                    </tr>
+                    <tr class="totals-row">
+                        <td colspan="3" style="text-align:right; padding-right:1rem;">Monthly subtotal (exc. VAT):</td>
+                        <td data-label="Monthly Total">£1,217.40</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="pricing-cta">
+                <a href="https://landing.bigchange.com/2zpzaCaWM5N4L6PxV" target="_blank" class="btn btn-primary" style="font-size:1.1rem; padding:1rem 2.5rem; box-shadow: 0 4px 14px rgba(40,226,137,0.35);">View Formal Quotation Document</a>
+            </div>
+
+            <h3 style="font-family:var(--font-body); font-size:1.1rem; margin-bottom:0.75rem;">What happens next</h3>
+
+            <div class="next-steps-list">
+                <div class="ns-item">
+                    <div class="ns-num">1</div>
+                    <h4>Confirm User Numbers</h4>
+                    <p>Magna Signs to confirm exact headcount for the fitting-only and end-to-end scenarios.</p>
+                </div>
+                <div class="ns-item">
+                    <div class="ns-num">2</div>
+                    <h4>Proof of Concept Build</h4>
+                    <p>Emilio and the BigChange technical team build a bespoke PoC showing both the bolt-on and full-system options.</p>
+                </div>
+                <div class="ns-item">
+                    <div class="ns-num">3</div>
+                    <h4>PoC Review — Thursday 30th, 11am</h4>
+                    <p>We walk through the custom build together and decide which path makes sense for Magna Signs.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>This proposal was built specifically for Chloe and Mike at Magna Signs.</p>
+        <p style="margin-top:0.5rem;">&copy; 2026 BigChange. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // ─── ROI Calculator ───
+    const $ = id => document.getElementById(id);
+    const rEng = $('r-eng'), rJobs = $('r-jobs'), rOff = $('r-off'), rSal = $('r-sal');
+
+    function calc() {
+        const nEng = +rEng.value, nJobs = +rJobs.value, nOff = +rOff.value, sal = +rSal.value;
+        $('v-eng').textContent = nEng;
+        $('v-jobs').textContent = nJobs;
+        $('v-off').textContent = nOff;
+        $('v-sal').textContent = '£' + sal.toLocaleString();
+
+        const rate = 35, days = 252, fuelPerVan = 4000;
+        const engSave = (8 * 0.15) * rate * days * nEng;
+        const offSave = sal * 0.20 * nOff;
+        const fuelSave = fuelPerVan * 0.12 * nEng;
+        const total = engSave + offSave + fuelSave;
+
+        const fmt = n => '£' + Math.round(n).toLocaleString();
+        $('total-savings').textContent = fmt(total);
+        $('s-eng').textContent = fmt(engSave);
+        $('s-off').textContent = fmt(offSave);
+        $('s-fuel').textContent = fmt(fuelSave);
+
+        $('t-eng').textContent = nEng + ' fitters × 15% productivity gain (~1.2 hrs/day) @ £' + rate + '/hr × ' + days + ' working days.';
+        $('t-off').textContent = nOff + ' staff × 20% admin time reduction @ avg salary £' + sal.toLocaleString() + '.';
+        $('t-fuel').textContent = nEng + ' vehicles × 12% fuel reduction (based on ~£' + fuelPerVan.toLocaleString() + ' annual spend per van).';
+
+        // Donut
+        const c = 251.2, t = total || 1;
+        const eD = (engSave / t) * c, oD = (offSave / t) * c, fD = (fuelSave / t) * c;
+        $('d-eng').style.strokeDasharray = eD + ' ' + c;
+        $('d-off').style.strokeDasharray = oD + ' ' + c;
+        $('d-off').style.strokeDashoffset = -eD;
+        $('d-fuel').style.strokeDasharray = fD + ' ' + c;
+        $('d-fuel').style.strokeDashoffset = -(eD + oD);
+    }
+
+    [rEng, rJobs, rOff, rSal].forEach(el => el.addEventListener('input', calc));
+    calc();
+
+    // ─── Timeline ───
+    const steps = document.querySelectorAll('.timeline-step');
+    steps.forEach(step => {
+        step.addEventListener('click', () => {
+            steps.forEach(s => s.classList.remove('active'));
+            step.classList.add('active');
+            const detail = document.getElementById('tl-detail');
+            detail.style.opacity = '0.4';
+            setTimeout(() => {
+                $('tl-title').textContent = step.dataset.title;
+                $('tl-period').textContent = step.dataset.period;
+                $('tl-desc').textContent = step.dataset.desc;
+                detail.style.opacity = '1';
+            }, 120);
+        });
+    });
+});
+</script>
+
+</body>
+</html>
